@@ -1,15 +1,27 @@
 {
-  "generated_at": "2026-12-10T10:03:57.280934+00:00",
+  "generated_at": "2026-12-11T11:15:08.560709+00:00",
   "source_stats": {
-    "Grants.gov (USAID/BHA, US federal)": 65,
+    "Grants.gov (USAID/BHA, US federal)": 66,
     "EU Funding & Tenders Portal": 25,
     "UNGM (UN system tenders)": 0,
     "UN Partner Portal (CFEIs)": 0,
     "Donor pages (Gates/ADB/World Bank)": 0,
     "ReliefWeb (humanitarian appeals)": 0
   },
-  "count": 64,
+  "count": 65,
   "opportunities": [
+    {
+      "source_system": "Grants.gov",
+      "title": "SMART FY26 Invited to Apply - Keep Young Athletes Safe Continuation",
+      "donor": "SMART",
+      "countries": [],
+      "published": "12/10/2026",
+      "deadline": "2026-12-14",
+      "url": "https://www.grants.gov/search-results-detail/364370",
+      "opportunity_number": "O-SMART-2026-172840",
+      "wash_relevance": "medium",
+      "days_left": 3
+    },
     {
       "source_system": "Grants.gov",
       "title": "WATER RESOURCES RESEARCH ACT PROGRAM ANNUAL BASE GRANTS",
@@ -20,7 +32,7 @@
       "url": "https://www.grants.gov/search-results-detail/364278",
       "opportunity_number": "G27AS00170",
       "wash_relevance": "medium",
-      "days_left": 20
+      "days_left": 19
     },
     {
       "source_system": "Grants.gov",
@@ -32,7 +44,7 @@
       "url": "https://www.grants.gov/search-results-detail/364019",
       "opportunity_number": "TAT-FY27",
       "wash_relevance": "medium",
-      "days_left": 21
+      "days_left": 20
     },
     {
       "source_system": "Grants.gov",
@@ -44,7 +56,7 @@
       "url": "https://www.grants.gov/search-results-detail/364018",
       "opportunity_number": "SWMFY27",
       "wash_relevance": "medium",
-      "days_left": 21
+      "days_left": 20
     },
     {
       "source_system": "Grants.gov",
@@ -56,7 +68,7 @@
       "url": "https://www.grants.gov/search-results-detail/364301",
       "opportunity_number": "USDA-FAS-10627-0700-25-26-P",
       "wash_relevance": "medium",
-      "days_left": 28
+      "days_left": 27
     },
     {
       "source_system": "Grants.gov",
@@ -68,7 +80,7 @@
       "url": "https://www.grants.gov/search-results-detail/357021",
       "opportunity_number": "PAR-25-221",
       "wash_relevance": "medium",
-      "days_left": 28
+      "days_left": 27
     },
     {
       "source_system": "Grants.gov",
@@ -80,7 +92,7 @@
       "url": "https://www.grants.gov/search-results-detail/344715",
       "opportunity_number": "23-525",
       "wash_relevance": "medium",
-      "days_left": 32
+      "days_left": 31
     },
     {
       "source_system": "EU Funding & Tenders Portal",
@@ -91,7 +103,7 @@
       "deadline": "2027-01-14",
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/DIGITAL-ECCC-2027-DEPLOY-CYBER-11-AI4SME",
       "wash_relevance": "medium",
-      "days_left": 35
+      "days_left": 34
     },
     {
       "source_system": "Grants.gov",
@@ -103,7 +115,7 @@
       "url": "https://www.grants.gov/search-results-detail/364290",
       "opportunity_number": "EPA-OA-OASES-26-09",
       "wash_relevance": "medium",
-      "days_left": 41
+      "days_left": 40
     },
     {
       "source_system": "Grants.gov",
@@ -115,7 +127,7 @@
       "url": "https://www.grants.gov/search-results-detail/364145",
       "opportunity_number": "USDA-FS-2026-LSR-TRIBAL",
       "wash_relevance": "medium",
-      "days_left": 47
+      "days_left": 46
     },
     {
       "source_system": "Grants.gov",
@@ -127,7 +139,7 @@
       "url": "https://www.grants.gov/search-results-detail/364144",
       "opportunity_number": "USDA-FS-2026-LSR",
       "wash_relevance": "medium",
-      "days_left": 47
+      "days_left": 46
     },
     {
       "source_system": "Grants.gov",
@@ -139,7 +151,7 @@
       "url": "https://www.grants.gov/search-results-detail/364346",
       "opportunity_number": "EPA-OA-OASES-26-13",
       "wash_relevance": "medium",
-      "days_left": 55
+      "days_left": 54
     },
     {
       "source_system": "Grants.gov",
@@ -151,7 +163,7 @@
       "url": "https://www.grants.gov/search-results-detail/364344",
       "opportunity_number": "EPA-OA-OASES-26-11",
       "wash_relevance": "medium",
-      "days_left": 55
+      "days_left": 54
     },
     {
       "source_system": "Grants.gov",
@@ -163,7 +175,7 @@
       "url": "https://www.grants.gov/search-results-detail/358821",
       "opportunity_number": "RFA-AA-28-005",
       "wash_relevance": "medium",
-      "days_left": 62
+      "days_left": 61
     },
     {
       "source_system": "Grants.gov",
@@ -175,7 +187,7 @@
       "url": "https://www.grants.gov/search-results-detail/358826",
       "opportunity_number": "RFA-AA-28-006",
       "wash_relevance": "medium",
-      "days_left": 62
+      "days_left": 61
     },
     {
       "source_system": "Grants.gov",
@@ -187,7 +199,7 @@
       "url": "https://www.grants.gov/search-results-detail/358827",
       "opportunity_number": "RFA-AA-28-007",
       "wash_relevance": "medium",
-      "days_left": 62
+      "days_left": 61
     },
     {
       "source_system": "Grants.gov",
@@ -199,7 +211,7 @@
       "url": "https://www.grants.gov/search-results-detail/363912",
       "opportunity_number": "DFOP0017890",
       "wash_relevance": "medium",
-      "days_left": 66
+      "days_left": 65
     },
     {
       "source_system": "EU Funding & Tenders Portal",
@@ -210,7 +222,7 @@
       "deadline": "2027-04-08",
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-02-CLIMATE-01-two-stage",
       "wash_relevance": "medium",
-      "days_left": 119
+      "days_left": 118
     },
     {
       "source_system": "Grants.gov",
@@ -222,7 +234,7 @@
       "url": "https://www.grants.gov/search-results-detail/363699",
       "opportunity_number": "F26AS00105",
       "wash_relevance": "medium",
-      "days_left": 141
+      "days_left": 140
     },
     {
       "source_system": "Grants.gov",
@@ -234,7 +246,7 @@
       "url": "https://www.grants.gov/search-results-detail/362396",
       "opportunity_number": "R26AS00079",
       "wash_relevance": "medium",
-      "days_left": 259
+      "days_left": 258
     },
     {
       "source_system": "Grants.gov",
@@ -246,7 +258,7 @@
       "url": "https://www.grants.gov/search-results-detail/362395",
       "opportunity_number": "R26AS00034",
       "wash_relevance": "medium",
-      "days_left": 259
+      "days_left": 258
     },
     {
       "source_system": "Grants.gov",
@@ -258,7 +270,7 @@
       "url": "https://www.grants.gov/search-results-detail/362394",
       "opportunity_number": "R26AS00017",
       "wash_relevance": "medium",
-      "days_left": 272
+      "days_left": 271
     },
     {
       "source_system": "Grants.gov",
@@ -270,7 +282,7 @@
       "url": "https://www.grants.gov/search-results-detail/364147",
       "opportunity_number": "DFOP0020010",
       "wash_relevance": "medium",
-      "days_left": 294
+      "days_left": 293
     },
     {
       "source_system": "Grants.gov",
@@ -282,7 +294,7 @@
       "url": "https://www.grants.gov/search-results-detail/360261",
       "opportunity_number": "FA238424S2334",
       "wash_relevance": "medium",
-      "days_left": 294
+      "days_left": 293
     },
     {
       "source_system": "Grants.gov",
@@ -294,7 +306,7 @@
       "url": "https://www.grants.gov/search-results-detail/360262",
       "opportunity_number": "FA238424S2335",
       "wash_relevance": "medium",
-      "days_left": 294
+      "days_left": 293
     },
     {
       "source_system": "Grants.gov",
@@ -306,7 +318,7 @@
       "url": "https://www.grants.gov/search-results-detail/361822",
       "opportunity_number": "HHS-2026-ACF-ORR-ZU-0019",
       "wash_relevance": "medium",
-      "days_left": 295
+      "days_left": 294
     },
     {
       "source_system": "Grants.gov",
@@ -318,7 +330,7 @@
       "url": "https://www.grants.gov/search-results-detail/356559",
       "opportunity_number": "GR-RCE-25-001",
       "wash_relevance": "medium",
-      "days_left": 325
+      "days_left": 324
     },
     {
       "source_system": "Grants.gov",
@@ -330,7 +342,7 @@
       "url": "https://www.grants.gov/search-results-detail/362755",
       "opportunity_number": "R26AS00349",
       "wash_relevance": "medium",
-      "days_left": 432
+      "days_left": 431
     },
     {
       "source_system": "Grants.gov",
@@ -342,7 +354,7 @@
       "url": "https://www.grants.gov/search-results-detail/355417",
       "opportunity_number": "RFA-OH-25-002",
       "wash_relevance": "medium",
-      "days_left": 686
+      "days_left": 685
     },
     {
       "source_system": "Grants.gov",
@@ -354,7 +366,7 @@
       "url": "https://www.grants.gov/search-results-detail/362325",
       "opportunity_number": "ETA-TEGL-09-24-CH1",
       "wash_relevance": "medium",
-      "days_left": 752
+      "days_left": 751
     },
     {
       "source_system": "Grants.gov",
@@ -366,7 +378,7 @@
       "url": "https://www.grants.gov/search-results-detail/325932",
       "opportunity_number": "W911NF-20-S-0008",
       "wash_relevance": "medium",
-      "days_left": 842
+      "days_left": 841
     },
     {
       "source_system": "Grants.gov",
@@ -378,7 +390,7 @@
       "url": "https://www.grants.gov/search-results-detail/362715",
       "opportunity_number": "P26AS00125",
       "wash_relevance": "medium",
-      "days_left": 1422
+      "days_left": 1421
     },
     {
       "source_system": "Grants.gov",
@@ -390,7 +402,7 @@
       "url": "https://www.grants.gov/search-results-detail/362717",
       "opportunity_number": "P26AS00146",
       "wash_relevance": "medium",
-      "days_left": 1451
+      "days_left": 1450
     },
     {
       "source_system": "Grants.gov",
@@ -402,7 +414,7 @@
       "url": "https://www.grants.gov/search-results-detail/356612",
       "opportunity_number": "HDTRA1-25-S-0001",
       "wash_relevance": "medium",
-      "days_left": 2851
+      "days_left": 2850
     },
     {
       "source_system": "Grants.gov",
@@ -414,7 +426,7 @@
       "url": "https://www.grants.gov/search-results-detail/363616",
       "opportunity_number": "26-518",
       "wash_relevance": "medium",
-      "days_left": 18197
+      "days_left": 18196
     },
     {
       "source_system": "Grants.gov",
@@ -426,7 +438,7 @@
       "url": "https://www.grants.gov/search-results-detail/363383",
       "opportunity_number": "DFOP0018775",
       "wash_relevance": "medium",
-      "days_left": 26320
+      "days_left": 26319
     },
     {
       "source_system": "Grants.gov",
@@ -438,7 +450,7 @@
       "url": "https://www.grants.gov/search-results-detail/363384",
       "opportunity_number": "DFOP0018774",
       "wash_relevance": "medium",
-      "days_left": 26320
+      "days_left": 26319
     },
     {
       "source_system": "Grants.gov",
@@ -450,7 +462,7 @@
       "url": "https://www.grants.gov/search-results-detail/363381",
       "opportunity_number": "DFOP0018770",
       "wash_relevance": "medium",
-      "days_left": 26320
+      "days_left": 26319
     },
     {
       "source_system": "Grants.gov",
@@ -462,7 +474,7 @@
       "url": "https://www.grants.gov/search-results-detail/363225",
       "opportunity_number": "DFOP0017180",
       "wash_relevance": "medium",
-      "days_left": 26320
+      "days_left": 26319
     },
     {
       "source_system": "Grants.gov",
@@ -474,7 +486,7 @@
       "url": "https://www.grants.gov/search-results-detail/358289",
       "opportunity_number": "DFOP0017042",
       "wash_relevance": "medium",
-      "days_left": 26320
+      "days_left": 26319
     },
     {
       "source_system": "Grants.gov",
@@ -486,7 +498,7 @@
       "url": "https://www.grants.gov/search-results-detail/363786",
       "opportunity_number": "DFOP0018819",
       "wash_relevance": "medium",
-      "days_left": 26320
+      "days_left": 26319
     },
     {
       "source_system": "Grants.gov",
@@ -742,13 +754,13 @@
     },
     {
       "source_system": "Grants.gov",
-      "title": "A Holistic Approach to Study Non-Addictive Natural Products for Pain Management",
+      "title": "HEAL Initiative: A Holistic Approach to Study Non-Addictive Natural Products for Pain Management (U01 Clinical Trial Optional)",
       "donor": "National Institutes of Health",
       "countries": [],
       "published": "04/22/2026",
       "deadline": null,
       "url": "https://www.grants.gov/search-results-detail/362025",
-      "opportunity_number": "PAR-28-009",
+      "opportunity_number": "RFA-AT-28-003",
       "wash_relevance": "medium",
       "days_left": null
     },
